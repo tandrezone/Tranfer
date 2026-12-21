@@ -1,0 +1,4 @@
+# State
+## Goal
+## Decisions
+## Next
